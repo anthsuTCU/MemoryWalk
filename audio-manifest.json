@@ -90,10 +90,10 @@
   {
     "station": "03",
     "role": "女老師",
-    "source": "../校史導覽/3.慈誠懿德會/女老師_雅琪_聊天-你對慈濟的印.mp3",
+    "source": "../校史導覽/3.慈誠懿德會/女老師--慈懿會.m4a",
     "destination": "assets/audio/official/03-senior-woman.mp3",
-    "durationSeconds": 86.076,
-    "sha256": "551381781242ad27fdfa9d0278e08ff536befb5e179bf62341d820eade6f6670"
+    "durationSeconds": 82.24,
+    "sha256": "af63210dca9a3db035aad6367139d76eb77e680efbfe97bbe527f9497b59b63e"
   },
   {
     "station": "04",
